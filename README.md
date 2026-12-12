@@ -31,7 +31,7 @@ Criador de fichas de **Tormenta20** gratuito e em português. Funciona direto no
 
 - Guia a criação passo a passo e avisa o que ainda falta escolher.
 - Calcula atributos, perícias, PV, PM, Defesa, deslocamento, carga, CD de magias e ataques.
-- Inclui 18 classes, 19 classes variantes, 79 raças, 142 origens, 12 distinções, poderes, deuses, magias e equipamentos (detalhes em [Conteúdo incluído](#conteúdo-incluído)).
+- Inclui 18 classes, 19 classes variantes, 79 raças, 142 origens, 12 distinções, 92 deuses (72 deles menores), poderes, magias e equipamentos (detalhes em [Conteúdo incluído](#conteúdo-incluído)).
 - Tem multiclasse, retrato do personagem, rolagem de dados com um clique, controle de PV e PM, condições e inventário.
 - Guarda vários personagens, salva sozinha e exporta e importa fichas em arquivo.
 - Tem tema claro e escuro e versão para imprimir ou salvar em PDF.
@@ -70,6 +70,17 @@ As **classes variantes** (Necromante, Duelista, Usurpador, Atleta, Burguês e as
 Ser devoto é opcional para a maioria das classes e dá **1 poder concedido**. Clérigos, druidas, paladinos e frades ganham 2 (e algumas variantes também). A ficha avisa quando a classe exige ou proíbe certos deuses.
 
 Com o livro **Dragão Brasil** ligado, a lista traz também 10 **deuses menores** da revista: as deusas de *Legend of Zelda* (Din, Farore, Nayru e Hylia), os Perpétuos de *Sandman* (Desejo, Desespero, Morte e Sonho), Eucharion e a Santa Bola de Fogo.
+
+#### Deuses menores do Guia
+
+Com o **Guia de Deuses Menores** ligado, a lista ganha 59 deuses menores (de A Espada-Deus a Zakharov, passando por Akok, Hippion, Sckhar e o Deus das Cidades). Com **Deuses & Heróis** ligado, entram também Gwendolynn, Mauziell e Tibar. Cada um mostra o **status divino** (de 1 a 5), a natureza, os devotos e o poder concedido. A ficha aplica sozinha as regras do guia:
+
+- cada deus menor concede **um único poder**;
+- quem ganharia dois poderes (clérigos, druidas, frades e paladinos) recebe, no lugar do segundo, **PM extras iguais a 1 + o status do deus**, limitados pelo nível do personagem;
+- devotos conjuradores divinos só lançam magias **até o círculo igual ao status** do deus. A seção de magias mostra o limite, e a ficha avisa se houver magia acima dele;
+- todo deus menor aceita clérigos e frades. Druidas e paladinos só podem ser devotos se aparecerem na lista de devotos do deus (cada deus tem um único paladino por vez). A ficha avisa quando a classe não é aceita.
+
+Alguns deuses do guia estão **mortos** na época atual de Arton, como Altair, Betsumial, Cette, Goharom, Granto e Lupan. A lista os marca como "morto", e o painel lembra de combinar com o mestre. Sartan, o Deus da Desolação, não é permitido para jogadores e ficou de fora.
 
 ### Atributos
 
@@ -153,7 +164,7 @@ Clique em **Imprimir**. A ficha gera uma versão limpa, sem botões, em páginas
 ## Preferências e ajustes
 
 - **Tema:** alterna entre automático, claro e escuro.
-- **Livros:** nas listas de escolha, os botões **Tormenta20**, **Ameaças / Atlas de Arton**, **Deuses & Heróis** e **Dragão Brasil** mostram ou escondem o conteúdo de cada livro.
+- **Livros:** nas listas de escolha, os botões **Tormenta20**, **Ameaças / Atlas de Arton**, **Deuses & Heróis**, **Dragão Brasil**, **Guia de Deuses Menores**, **Guia de NPCs** e **Uma Visita a Vectora** mostram ou escondem o conteúdo de cada livro. Livros novos já chegam ligados.
 - **Ajustes manuais** (seção Anotações): soma bônus que a ficha não calcula sozinha, como itens mágicos, bênçãos e regras da mesa, em PV, PM, Defesa, deslocamento, carga, RD, atributos e perícias.
 - **Ajuda:** o botão Ajuda resume tudo isto dentro da própria ficha.
 
@@ -163,6 +174,7 @@ Clique em **Imprimir**. A ficha gera uma versão limpa, sem botões, em páginas
 - Alguns **pré-requisitos** aparecem como "confira". Nesses casos, quem decide é você e o mestre.
 - A **admissão** numa distinção acontece na história: a ficha só registra a distinção que você marcar.
 - Algumas escolhas livres, como os pontos de atributo do Vassalo nos níveis altos, entram pelos **Ajustes manuais**.
+- Itens que valem fora do inventário, como as esculturas de Vectora (+2 ou +5 PM guardadas no lar), também entram pelos **Ajustes manuais**.
 - Os textos são **resumos** das regras. Para o texto completo, consulte os livros oficiais.
 
 ## Conteúdo incluído
@@ -174,13 +186,15 @@ Clique em **Imprimir**. A ficha gera uma versão limpa, sem botões, em páginas
 | **Raças** | 79 |
 | **Origens** | 142 (101 regionais) |
 | **Distinções** | 12, com 69 poderes |
-| **Poderes** | 230 gerais, 749 de classe, 161 concedidos e 96 de raça |
-| **Deuses** | 30 (20 maiores e 10 menores) |
-| **Magias** | 273, do 1º ao 5º círculo |
-| **Equipamento** | 106 armas, 23 armaduras, 7 escudos e 293 itens |
+| **Poderes** | 231 gerais, 750 de classe, 223 concedidos e 96 de raça |
+| **Deuses** | 92: 20 maiores e 72 menores (59 do Guia de Deuses Menores, 10 da Dragão Brasil e 3 de Deuses & Heróis) |
+| **Magias** | 275, do 1º ao 5º círculo |
+| **Equipamento** | 111 armas, 23 armaduras, 7 escudos e 318 itens |
 | **Condições** | 34, mais 28 da Dragão Brasil |
 
-Livros e fontes: *Tormenta20 (Edição Jogo do Ano)*, *Ameaças de Arton*, *Atlas de Arton*, *Deuses & Heróis de Arton* e a revista *Dragão Brasil*.
+Livros e fontes: *Tormenta20 (Edição Jogo do Ano)*, *Ameaças de Arton*, *Atlas de Arton*, *Deuses & Heróis de Arton*, *Guia de Deuses Menores*, *Guia de NPCs*, *Uma Visita a Vectora* e a revista *Dragão Brasil*.
+
+Do **Guia de NPCs** entraram o que serve para personagens jogadores: 5 armas (cajado de batalha, kum'shrak, maça de guerra, machado de lenha e pistola-tambor), a magia Preparação de Batalha, os poderes Caminho da Mão Vazia e Serpentes Dracônicas (de arcanista) e os poderes concedidos que o guia repete. De **Uma Visita a Vectora** entraram 25 itens das lojas da cidade (instante engarrafado, chave dimensional, pó de estrela cadente, figurino teatral e outros). As fichas dos NPCs, os serviços, as melhorias de itens e as criaturas à venda ficaram de fora.
 
 ## Perguntas frequentes
 
